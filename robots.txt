@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nam128.github.io/sitemap.xml
